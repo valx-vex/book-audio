@@ -1,0 +1,14 @@
+# The book-audio example: two short fables read by a preset voice.
+# Run it from anywhere:  book-audio all path/to/two-fables/book.toml
+# The audiobook lands next to this file, in audio/Two Fables.m4b
+
+title    = "Two Fables"
+author   = "After Aesop"
+language = "English"
+source   = "fables.md"
+chapter_heading = "# Chapter "   # a line starting with this begins a chapter
+
+[voice]
+model = "customvoice"            # a preset voice: no recording to prepare
+voice = "ryan"                   # serena, vivian, uncle_fu, ryan, aiden, ono_anna, sohee, eric, dylan
+instruct = "A calm storyteller reading aloud, warm and unhurried."

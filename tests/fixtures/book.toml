@@ -1,0 +1,18 @@
+title = "Mini Book"
+author = "Fixture Author"
+language = "English"
+source = "mini_book.md"
+chapter_heading = "# Chapter "
+
+[voice]
+model = "customvoice"
+voice = "Ryan"
+instruct = "warm"
+
+[pauses]
+
+[[casting]]
+name = "ryan"
+model = "customvoice"
+voice = "Ryan"
+instruct = "warm"
