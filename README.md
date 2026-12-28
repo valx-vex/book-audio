@@ -1,5 +1,7 @@
 # book-audio
 
+<kbd>beta</kbd> &nbsp;It is young. If it breaks on your machine, open an issue and tell us what you saw.
+
 Turn a Markdown book into an audiobook, on your own Mac, with a narrator voice you choose. You get one **M4B** file with chapters (it opens in Apple Books and remembers where you stopped) and one **MP3 per chapter**.
 
 The narrator is the open speech model **Qwen3-TTS 1.7B**, run locally through [mlx-audio](https://github.com/Blaizzy/mlx-audio). There is no account to create and no cloud service: the book is read on your Mac, and book-audio never sends your text anywhere. The only thing fetched from the internet is the speech model itself.
